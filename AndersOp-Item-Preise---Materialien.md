@@ -37,3 +37,7 @@ Materialien
 
 `•Kupferbarren` `1` `Buy: 7,6` `Sell: ???`
 
+`•Kupferblock` `1` `Buy: 28,8` `Sell: 8,1`
+
+`•Amethystscherbe` `1` `Buy: 3,9` `Sell: 1,1`
+
