@@ -27,3 +27,13 @@ Materialien
 
 `•Goldblock` `1` `Buy: 219,0` `Sell: 116,7`
 
+`•Holzkohle` `1` `Buy: 13,2` `Sell: 0,8`
+
+`•Kohle` `1` `Buy: 17,5` `Sell: 4,7`
+
+`•Kohleblock` `1` `Buy: 95,0` `Sell: 65,0`
+
+`•Ruhkupfer` `1` `Buy: 0,8` `Sell: ???`
+
+`•Kupferbarren` `1` `Buy: 7,6` `Sell: ???`
+
